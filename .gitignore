@@ -1,0 +1,4 @@
+output/
+kit/
+kit.tar.gz
+__pycache__/
